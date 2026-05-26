@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Animations & UI Feedback</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body class="bg-slate-950 text-white">
+        <header>
+            <h1 class="text-center font-bold text-3xl">Animations & UI Feedback</h1>
+            <p class="text-center font-semibold text-lg">Hover, click, and interact with the elements below</p>
+        </header>
+
+        <section class="mt-20 mx-3">
+            <h1 class="font-bold text-xl mb-10">built-in Animations</h1>
+            <div class="grid grid-cols-4 h-30 gap-3">
+                <div class="h-full text-center bg-gray-700 flex flex-col items-center justify-around rounded-xl">
+                    <div class="size-10 border-blue-600 rounded-full border-t-8 mx-auto animate-spin mt-4"></div>
+                    <h2 class="mt-16">animate-spin</h2>
+                    <p class="mb-4">loading-spinner</p>
+                </div>
+                <div class="h-full text-center bg-gray-700 flex flex-col items-center justify-around rounded-xl">
+                    <div class="bg-emerald-400 size-10 rounded-full mx-auto animate-ping mt-4"></div>
+                    <h2 class="mt-16">animate-ping</h2>
+                    <p class="mb-4">Notifications</p>
+                </div>
+                <div class="h-full text-center bg-gray-700 flex flex-col items-center justify-around rounded-xl">
+                    <div class="mt-4 bg-purple-400 size-10 rounded-xl animate-pulse"></div>
+                    <h2 class="mt-16">animate-pulse</h2>
+                    <p class="mb-4">Skeleton loading</p>
+                </div>
+                <div class="h-full text-center bg-gray-700 flex flex-col items-center justify-around rounded-xl">
+                    <div class="mt-4 bg-orange-600 size-10 rounded-full animate-bounce"></div>
+                    <h2 class="mt-16">animate-bounce</h2>
+                    <p class="mb-4">Scroll Notifications</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-20 mx-3">
+            <h1 class="mb-10 font-bold text-xl">Button Animations</h1>
+            <div class="grid grid-cols-6 gap-3 mx-3 h-20">
+                <button class="rounded-lg p-2 bg-blue-500 hover:scale-110 in-out-back duration-300">Scale Effect</button>
+                <button class="rounded-lg p-2 bg-purple-400 hover:scale-110 hover:shadow-purple-400 hover:shadow-xl/30 in-out-back duration-300">Shadow + Scale</button>
+                <button class="rounded-lg p-2 bg-lime-500 hover:opacity-70 hover:bg-purple-500 in-out-back duration-300">Color Transition</button>
+                <button class="rounded-lg p-2 bg-orange-600 hover:-rotate-20 in-out-back duration-300">Rotate Effect</button>
+                <button class="rounded-lg p-2 bg-pink-500 hover:-translate-y-2 in-ease-out duration-300">Lift Effect</button>
+                <button class="rounded-lg p-2 bg-sky-500 in-ease-out duration-300 hover:-translate-y-2 hover:-rotate-20 hover:scale-110 hover:shadow-sky-500 hover:shadow-xl/30 hover:opacity-70 hover:bg-blue-400">Combined</button>
+            </div>
+        </section>
+
+        <section class="mt-20 mx-3">
+            <h1 class="font-bold text-xl mb-10">Card Animations</h1>
+            <div class="grid grid-cols-3 gap-3 mx-3">
+                <div class="p-4 bg-gray-700 rounded-xl in-out-bounce duration-300 hover:-translate-y-4 hover:shadow-blue-500 hover:shadow-xl/30">
+                    <div class="bg-cyan-500 rounded-xl size-10 ml-5 mt-5 mb-4"></div>
+                    <h1 class="ml-2 font-semibold">Lift & Shadow</h1>
+                    <p class="ml-4">hover:-translate-y-2 hover:shadow-blue-500 <br>
+                        hover:shadow-xl/30
+                    </p>
+                </div>
+                <div class="p-4 bg-gray-700 rounded-xl in-out-bounce duration-300 hover:scale-110 hover:-rotate-20 group">
+                    <div class="bg-green-400 rounded-xl size-10 ml-5 mt-5 mb-4 group-hover:-rotate-20"></div>
+                    <h1 class="ml-2 font-semibold">Scale & Rotate</h1>
+                    <p class="ml-4">hover:scale-105 hover:rotate-10</p>
+                </div>
+                <div class="p-4 bg-gray-700 rounded-xl in-out-bounce duration-300 hover:border-purple-500 hover:border-4 group-hover:translate-x-4">
+                    <div class="bg-purple-500 rounded-xl size-10 ml-5 mt-5 mb-4"></div>
+                    <h1 class="ml-2 font-semibold">Border-reveal</h1>
+                    <p class="ml-4">hover:border-purple-500</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-20 mx-3">
+            <h1 class="font-bold text-xl mb-10">Notification badges</h1>
+            <div class="flex gap-4 mx-3">
+                <div class="bg-gray-700 size-15 rounded-xl relative text-center flex items-center justify-center">
+                    <ion-icon class="text-yellow-400 size-7" name="notifications-outline"></ion-icon>
+                    <div class="bg-red-600 text-white absolute top-0 right-0 size-3 rounded-full animate-ping"></div>
+                </div>
+                <div class="bg-gray-700 size-15 rounded-xl relative text-center flex items-center justify-center">
+                    <ion-icon class="size-7" name="logo-wechat"></ion-icon>
+                    <div class="bg-green-500 text-white absolute top-0 right-0 size-3 rounded-full animate-pulse"></div>
+                </div>
+                <div class="bg-gray-700 size-15 rounded-xl relative text-center flex items-center justify-center">
+                    <ion-icon class="size-7 text-blue-400" name="mail-outline"></ion-icon>
+                    <div class="bg-cyan-400 text-white absolute top-0 right-0 size-3 rounded-full animate-bounce"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-20 mx-3">
+            <h1 class="font-bold text-xl mb-10">Loading States</h1>
+            <div class="grid grid-cols-3 gap-3 h-40">
+                <div class="bg-gray-700 flex flex-col justify-between p-4 rounded-xl">
+                    <div class="rounded-lg animate-pulse in-out-bounce duration-300 size-10 bg-gray-500"></div>
+                    <div class="rounded-lg animate-pulse in-out-bounce duration-300 h-4 w-7/10 bg-gray-500"></div>
+                    <div class="rounded-lg animate-pulse in-out-bounce duration-300 h-2 w-full bg-gray-500"></div>
+                    <div class="rounded-lg animate-pulse in-out-bounce duration-300 h-4 w-8/10 bg-gray-500"></div>
+                    <p>Skeleton Loader</p>
+                </div>
+                <div class="bg-gray-700 rounded-xl p-4">
+                    <button class="flex gap-2 bg-cyan-600 p-3 rounded-xl">
+                        <div class="border-2 border-x-gray-500 border-t-gray-500 animate-spin size-3 rounded-full mt-2"></div>
+                        Loading
+                    </button>
+                    <p>
+                        Button with spinner
+                    </p>
+                </div>
+                <div class="bg-gray-700 rounded-xl p-4">
+                    <div class="flex gap-2 justify-center p-4">
+                        <div class="size-5 rounded-full bg-purple-500 [animation-delay:0] duration-300 in-out-bounce animate-bounce"></div>
+                        <div class="size-5 rounded-full bg-purple-500 [animation-delay:150ms] duration-300 in-out-bounce animate-bounce"></div>
+                        <div class="size-5 rounded-full bg-purple-500 [animation-delay:300ms] duration-300 in-out-bounce animate-bounce"></div>
+                    </div>
+                    <p class="text-center mt-3">Bouncing dots</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-20 mx-3 mb-10">
+            <h1 class="font-bold text-xl mb-10">Staggered Animations</h1>
+            <div class="grid grid-cols-4 gap-3 h-30">
+                <div class="flex justify-center items-center animate-pulse [animation-delay:0ms] duration-500 rounded-xl bg-blue-500">delay-0</div>
+                <div class="flex justify-center items-center animate-pulse [animation-delay:150ms] duration-500 rounded-xl bg-purple-500">delay-150</div>
+                <div class="flex justify-center items-center animate-pulse [animation-delay:300ms] duration-500 rounded-xl bg-pink-500">delay-300</div>
+                <div class="flex justify-center items-center animate-pulse [animation-delay:600ms] duration-500 rounded-xl bg-orange-500">delay-600</div>
+            </div>
+        </section>
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
